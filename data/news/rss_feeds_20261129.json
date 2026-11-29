@@ -1,0 +1,62 @@
+{
+  "data_busca": "2026-11-29T19:03:15.925081",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "STJ cria observatório para monitorar impactos da reforma tributária no Judiciário",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/stj-cria-observatorio-para-monitorar-impactos-da-reforma-tributaria-no-judiciario",
+          "resumo": "Comissão consultiva terá a atribuição de acompanhar a produção normativa relacionada ao IBS, à CBS e ao IS",
+          "data_publicacao": "Sun, 29 Nov 2026 13:25:49 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Relator muda voto e Carf não aplica tema do STF para reduzir multa de perdimento",
+          "link": "https://www.jota.info/tributos/relator-muda-voto-e-carf-nao-aplica-tema-do-stf-para-reduzir-multa-de-perdimento",
+          "resumo": "Tema 487 limitou a 20% as penalidades vinculadas a valor de operações, podendo chegar a 30% em circunstâncias agravantes",
+          "data_publicacao": "Sun, 29 Nov 2026 09:47:45 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "Infográfico: Calendário para definição da alíquota da CBS",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/infografico-calendario-para-definicao-da-aliquota-da-cbs",
+          "resumo": "Confira o que já foi deliberado e os próximos passos. Arraste o gráfico para o lado para ver todos os meses",
+          "data_publicacao": "Sat, 28 Nov 2026 13:12:44 +0000",
+          "palavras_chave": [
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Acordos internacionais da OMC não impedem Cide sobre direitos autorais, decide Carf",
+          "link": "https://www.jota.info/tributos/acordos-internacionais-da-omc-nao-impedem-cide-sobre-direitos-autorais-decide-carf",
+          "resumo": "Carf manteve cobranças referentes à aquisição pela ESPN Brasil de direitos de transmissão de obras televisivas",
+          "data_publicacao": "Sat, 28 Nov 2026 10:11:52 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
