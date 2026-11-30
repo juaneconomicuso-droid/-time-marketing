@@ -1,0 +1,82 @@
+{
+  "data_busca": "2026-11-30T23:57:26.646433",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "STJ propõe valor como critério para definir competência de julgamento de CBS/IBS",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/stj-propoe-valor-como-criterio-para-definir-competencia-de-julgamento-de-cbs-ibs",
+          "resumo": "Ministros se inspiraram no tema 1234, do STF, que definiu critérios para a judicialização da saúde",
+          "data_publicacao": "Mon, 30 Nov 2026 23:30:28 +0000",
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "A (in)dignidade do poder de reforma constitucional",
+          "link": "https://www.jota.info/opiniao-e-analise/colunas/observatorio-constitucional/a-indignidade-do-poder-de-reforma-constitucional",
+          "resumo": "A blindagem do Judiciário pela criação de limites à reforma não previstos na Constituição",
+          "data_publicacao": "Mon, 30 Nov 2026 17:00:41 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Abrintel vai ao STF contra taxa de fiscalização de torres de telecom que mudou de nome",
+          "link": "https://www.jota.info/stf/do-supremo/abrintel-vai-ao-stf-contra-taxa-de-fiscalizacao-de-torres-de-telecom-que-mudou-de-nome",
+          "resumo": "Entidade alega que cobrança feita pelo município de Picos, no Piauí, invade competência da União e pede a suspensão da norma",
+          "data_publicacao": "Mon, 30 Nov 2026 16:15:43 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        },
+        {
+          "titulo": "Alvos do Imposto Seletivo receberam R$ 3,3 bi em renúncias fiscais, aponta estudo da ACT Promoção da Saúde",
+          "link": "https://www.jota.info/coberturas-especiais/alvos-do-imposto-seletivo-receberam-r-33-bi-em-renuncias-fiscais-aponta-estudo-da-act-promocao-da-saude",
+          "resumo": "Fabricantes de refrigerantes, bebidas alcoólicas e cigarros seguem entre os beneficiários de incentivos federais",
+          "data_publicacao": "Mon, 30 Nov 2026 15:32:51 +0000",
+          "palavras_chave": [
+            "imposto"
+          ]
+        },
+        {
+          "titulo": "Especialistas defendem alíquotas mais altas para Imposto Seletivo",
+          "link": "https://www.jota.info/coberturas-especiais/especialistas-defendem-aliquotas-mais-altas-para-imposto-seletivo",
+          "resumo": "Em seminário na USP, juristas afirmam que o foco na saúde não impede o imposto de aumentar a arrecadação",
+          "data_publicacao": "Mon, 30 Nov 2026 15:29:27 +0000",
+          "palavras_chave": [
+            "imposto"
+          ]
+        },
+        {
+          "titulo": "As multas do IBS e da CBS, a LC 236 e o conflito com o STF",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/as-multas-do-ibs-e-da-cbs-a-lc-236-e-o-conflito-com-o-stf",
+          "resumo": "Há contradições entre as normas que tratam nacionalmente das penalidades isoladas, em todas as esferas",
+          "data_publicacao": "Mon, 30 Nov 2026 14:53:36 +0000",
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
