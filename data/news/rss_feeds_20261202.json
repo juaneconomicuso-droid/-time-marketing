@@ -1,0 +1,63 @@
+{
+  "data_busca": "2026-12-02T08:34:11.434712",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Reforma Tributária e preços regulados",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-e-precos-regulados",
+          "resumo": "Quem captura os ganhos tributários quando o preço não é livre?",
+          "data_publicacao": "Wed, 02 Dec 2026 07:45:03 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Reforma tributária pode trazer prejuízo bilionário à indústria nacional de defensivos agrícolas",
+          "link": "https://www.jota.info/coberturas-especiais/reforma-tributaria-pode-trazer-prejuizo-bilionario-a-industria-nacional-de-defensivos-agricolas",
+          "resumo": "Lei complementar reduz em 60% o IBS e a CBS sobre o produto pronto, mas deixou de fora o ingrediente ativo usado pela indústria nacional",
+          "data_publicacao": "Tue, 01 Dec 2026 16:23:32 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Alíquota da CBS: relator no Senado prevê recálculo e aprovação até 9 de dezembro",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro",
+          "resumo": "Assunto tramita na Comissão de Assuntos Econômicos, que precisa formular projeto para votação em Plenário",
+          "data_publicacao": "Tue, 01 Dec 2026 14:45:44 +0000",
+          "palavras_chave": [
+            "CBS"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "Redutor de ajuste e futuro das holdings imobiliárias diante da reforma tributária",
+          "link": "https://conjur.com.br/2026-dez-01/redutor-de-ajuste-e-futuro-das-holdings-imobiliarias-diante-da-reforma-tributaria/",
+          "resumo": "A reforma tributária, instituída pela Emenda Constitucional nº 132/2023 e regulamentada pela Lei Complementar nº 214/2025, representa uma profunda transformação na tributação das operações imobiliárias, exigindo uma revisão das estratégias jurídicas, contábeis e patrimoniais adotadas nas últimas déc",
+          "data_publicacao": "Tue, 01 Dec 2026 21:17:18 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
