@@ -1,0 +1,46 @@
+{
+  "data_busca": "2026-12-03T13:10:13.112242",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Vale perde processo de R$ 17 bilhões sobre cobrança de IRPJ/CSLL no Carf",
+          "link": "https://www.jota.info/tributos/vale-perde-processo-de-r-17-bilhoes-no-carf-mantem-cobranca-de-irpj-csll-de-r-17-bi-contra-a-vale",
+          "resumo": "Caso envolve supostas irregularidades na apuração de preço de transferência em exportações de minério de ferro e concentrado de cobre",
+          "data_publicacao": "Thu, 03 Dec 2026 09:36:43 +0000",
+          "palavras_chave": [
+            "CARF",
+            "IRPJ"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "A curva da reforma e a reforma da curva",
+          "link": "https://conjur.com.br/2026-dez-03/a-curva-da-reforma-e-a-reforma-da-curva/",
+          "resumo": "O assunto mais falado, além da vaga de Barroso no STF e do convite aceito por Trabuco, é a reforma do Judiciário. Do ministro Dino à OAB, passando pelo STF (grupo coordenado pelo ministro Fachin), por deputados e o Grupo Prerrogativas, todos têm o seu projeto. Paradoxalmente, quanto mais projetos, m",
+          "data_publicacao": "Thu, 03 Dec 2026 11:00:56 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
