@@ -1,0 +1,72 @@
+{
+  "data_busca": "2026-12-04T19:38:39.471057",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Imposto alto e acesso fácil levam brasileiros ao mercado ilegal, aponta pesquisa",
+          "link": "https://www.jota.info/tributos/imposto-alto-e-acesso-facil-levam-brasileiros-ao-mercado-ilegal-aponta-pesquisa",
+          "resumo": "Levantamento mostra que maioria da população acredita que cortar tributos é caminho mais eficaz contra pirataria",
+          "data_publicacao": "Fri, 04 Dec 2026 16:26:03 +0000",
+          "palavras_chave": [
+            "imposto"
+          ]
+        },
+        {
+          "titulo": "Tabela da CMED terá dois preços por medicamento conforme faixa de isenção da reforma",
+          "link": "https://www.jota.info/saude/tabela-da-cmed-tera-dois-precos-por-medicamento-conforme-faixa-de-isencao-da-reforma",
+          "resumo": "Descontos serão de 60% e de 100% de CBS e IBS; lista que define produtos de cada faixa ainda não foi divulgada",
+          "data_publicacao": "Fri, 04 Dec 2026 12:00:26 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "TCU aprova por unanimidade metodologia da CBS para 2028",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/tcu-aprova-por-unanimidade-metodologia-da-cbs-para-2028",
+          "resumo": "Critérios serão utilizados pela Receita na apuração dos percentuais, mas não definem o valor efetivo da alíquota, que será fixada pelo Senado",
+          "data_publicacao": "Fri, 04 Dec 2026 10:18:12 +0000",
+          "palavras_chave": [
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "A reforma tributária na conta de luz",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/a-reforma-tributaria-na-conta-de-luz",
+          "resumo": "Aneel abre consulta e expõe disputa sobre créditos e preços",
+          "data_publicacao": "Fri, 04 Dec 2026 08:00:24 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "Subvenção fiscal para investimento: programa Desenvolve na Bahia",
+          "link": "https://conjur.com.br/2026-dez-04/subvencao-para-investimento-e-o-caso-do-desenvolve-na-bahia/",
+          "resumo": "O que afasta a tributação federal de um incentivo de ICMS não é o nome que a lei estadual lhe dá, mas a renúncia definitiva de receita que ele produz. A distinção é necessária por causa da natureza do programa Desenvolve, concedido pelo estado da Bahia. A questão central é que o desconto de até […]\n",
+          "data_publicacao": "Fri, 04 Dec 2026 16:21:02 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
