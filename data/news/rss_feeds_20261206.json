@@ -1,0 +1,63 @@
+{
+  "data_busca": "2026-12-06T19:06:23.980662",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "A suspensão do crédito tributário via seguro garantia e fiança bancária pós-LC 236",
+          "link": "https://www.jota.info/opiniao-e-analise/colunas/pauta-fiscal/a-suspensao-do-credito-tributario-via-seguro-garantia-e-fianca-bancaria-pos-lc-236",
+          "resumo": "Novo marco legal exige aceite expresso do Fisco e regulamentação própria dos entes para suspender a cobrança",
+          "data_publicacao": "Sun, 06 Dec 2026 08:00:44 +0000",
+          "palavras_chave": [
+            "tributário"
+          ]
+        },
+        {
+          "titulo": "Imposto alto e acesso fácil levam brasileiros ao mercado ilegal, aponta pesquisa",
+          "link": "https://www.jota.info/tributos/imposto-alto-e-acesso-facil-levam-brasileiros-ao-mercado-ilegal-aponta-pesquisa",
+          "resumo": "Levantamento mostra que maioria da população acredita que cortar tributos é caminho mais eficaz contra pirataria",
+          "data_publicacao": "Fri, 04 Dec 2026 16:26:03 +0000",
+          "palavras_chave": [
+            "imposto"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "Reforma penal esbarra em suspeita e culpa na cessão de conta laranja",
+          "link": "https://conjur.com.br/2026-dez-06/reforma-penal-esbarra-em-suspeita-e-culpa-na-cessao-de-conta-laranja/",
+          "resumo": "A Lei nº 15.397/2026, vigente desde 4 de maio de 2026, reforçou a repressão às fraudes e aos ataques à infraestrutura de comunicação. A reforma merece atenção por alcançar mecanismos que sustentam a criminalidade, mas sua avaliação exige precisão. A meu ver, o avanço dependerá da capacidade de ident",
+          "data_publicacao": "Sun, 06 Dec 2026 16:23:57 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Revenda de veículos usados na reforma: crédito presumido do art. 171 da LC 214 e questões em aberto",
+          "link": "https://conjur.com.br/2026-dez-06/revenda-de-veiculos-usados-na-reforma-tributaria/",
+          "resumo": "A partir de 2027, com a extinção do PIS e da Cofins e a cobrança plena da CBS, as revendas de veículos usados deixam para trás um regime que conhecem há quase três décadas. No lugar dele entra o crédito presumido previsto no artigo 171 da Lei Complementar 214/2025. A regra é bem-vinda e tecnicamente",
+          "data_publicacao": "Sun, 06 Dec 2026 14:24:04 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
