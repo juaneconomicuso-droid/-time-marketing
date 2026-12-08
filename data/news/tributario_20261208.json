@@ -1,7 +1,17 @@
 {
   "fonte": "Tributário nos Bastidores",
-  "data_busca": "2026-12-08T00:23:08.812046",
+  "data_busca": "2026-12-08T22:15:38.168482",
   "noticias": [
+    {
+      "titulo": "Parecer da PGFN auxilia ações que tratam da exclusão do IBS e CBS nas bases ICMS e do ISS",
+      "link": "https://tributarionosbastidores.com.br/2026/12/parecer-da-pgfn-auxilia-acoes-que-tratam-da-exclusao-do-ibs-e-cbs-nas-bases-icms-e-do-iss/",
+      "resumo": "",
+      "data_publicacao": null,
+      "palavras_chave": [
+        "IBS",
+        "CBS"
+      ]
+    },
     {
       "titulo": "Reforma Tributária: PNCT regula procedimentos em caso de incerteza quanto às novas normas tributárias",
       "link": "https://tributarionosbastidores.com.br/2026/12/reforma-tributaria-pnct-regula-procedimentos-em-caso-de-incerteza-quanto-as-novas-normas-tributarias/",
@@ -17,17 +27,6 @@
       "resumo": "",
       "data_publicacao": null,
       "palavras_chave": [
-        "IBS",
-        "CBS"
-      ]
-    },
-    {
-      "titulo": "Reforma tributária cala o contribuinte: questionar ilegalidades ou inconstitucionalidades do IBS e da CBS pode se tornar impraticável",
-      "link": "https://tributarionosbastidores.com.br/2026/11/reforma-tributaria-cala-o-contribuinte-questionar-ilegalidades-ou-inconstitucionalidades-do-ibs-e-da-cbs-pode-se-tornar-impraticavel/",
-      "resumo": "",
-      "data_publicacao": null,
-      "palavras_chave": [
-        "Reforma Tributária",
         "IBS",
         "CBS"
       ]
@@ -73,18 +72,19 @@
       ]
     },
     {
-      "titulo": "TJSP suspende 10 liminares que afastavam a inclusão do IBS e da CBS na base do ICMS",
-      "link": "https://tributarionosbastidores.com.br/2026/11/tjsp-suspende-10-liminares-que-afastavam-a-inclusao-do-ibs-e-da-cbs-na-base-do-icms/",
+      "titulo": "Reforma tributária cala o contribuinte: questionar ilegalidades ou inconstitucionalidades do IBS e da CBS pode se tornar impraticável",
+      "link": "https://tributarionosbastidores.com.br/2026/11/reforma-tributaria-cala-o-contribuinte-questionar-ilegalidades-ou-inconstitucionalidades-do-ibs-e-da-cbs-pode-se-tornar-impraticavel/",
       "resumo": "",
       "data_publicacao": null,
       "palavras_chave": [
+        "Reforma Tributária",
         "IBS",
         "CBS"
       ]
     },
     {
-      "titulo": "Liminar determina a exclusão do IBS e CBS da base de cálculo do ISS",
-      "link": "https://tributarionosbastidores.com.br/2026/11/liminar-determina-a-exclusao-do-ibs-e-cbs-da-base-de-calculo-do-iss/",
+      "titulo": "TJSP suspende 10 liminares que afastavam a inclusão do IBS e da CBS na base do ICMS",
+      "link": "https://tributarionosbastidores.com.br/2026/11/tjsp-suspende-10-liminares-que-afastavam-a-inclusao-do-ibs-e-da-cbs-na-base-do-icms/",
       "resumo": "",
       "data_publicacao": null,
       "palavras_chave": [

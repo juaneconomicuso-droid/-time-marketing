@@ -1,53 +1,65 @@
 {
-  "data_busca": "2026-12-08T00:23:09.794595",
+  "data_busca": "2026-12-08T22:15:38.644575",
   "fontes": [
     {
       "fonte": "JOTA",
       "feed_url": "https://www.jota.info/feed",
       "noticias": [
         {
-          "titulo": "Governo prevê ajuste de R$ 100 bi com novo pacote fiscal; veja ponto a ponto",
-          "link": "https://www.jota.info/executivo/governo-preve-ajuste-de-r-100-bi-com-novo-pacote-fiscal-veja-ponto-a-ponto",
-          "resumo": "Medidas de despesa rendem R$ 78,4 bi e as de receita, R$ 22 bi; proposta taxa big techs",
-          "data_publicacao": "Mon, 07 Dec 2026 20:41:18 +0000",
+          "titulo": "PEC do ajuste fiscal prevê gatilhos para conter despesas se dívida pública crescer",
+          "link": "https://www.jota.info/legislativo/pec-do-ajuste-fiscal-preve-gatilhos-para-conter-despesas-se-divida-publica-crescer",
+          "resumo": "Texto prevê limitar alta real das despesas a menos de 1,8% e reduzir emendas e benefícios tributários",
+          "data_publicacao": "Tue, 08 Dec 2026 14:54:44 +0000",
           "palavras_chave": [
             "fiscal"
           ]
         },
         {
-          "titulo": "Os impactos da reforma tributária nas holdings imobiliárias e no setor de locações",
-          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/os-impactos-da-reforma-tributaria-nas-holdings-imobiliarias-e-no-setor-de-locacoes",
-          "resumo": "Análise deverá considerar patrimônio, operações, aproveitamento de créditos e necessidade de distribuição de lucros",
-          "data_publicacao": "Mon, 07 Dec 2026 13:34:43 +0000",
+          "titulo": "Reforma tributária coloca assessores de investimento diante de novo teste fiscal",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-coloca-assessores-de-investimento-diante-de-novo-teste-fiscal",
+          "resumo": "Decisão do STJ e reforma reacendem debate sobre o direito dos assessores ao Simples Nacional",
+          "data_publicacao": "Tue, 08 Dec 2026 14:00:43 +0000",
           "palavras_chave": [
-            "Reforma"
+            "Reforma",
+            "fiscal"
           ]
         },
         {
-          "titulo": "JOTA Principal | Governo Lula prevê enviar ao Congresso a segunda parte do pacote de ajuste fiscal",
-          "link": "https://www.jota.info/newsletters/jota-principal/governo-lula-segunda-parte-ajuste-fiscal",
-          "resumo": "Projetos devem prever cortes de despesas obrigatórias e ganhos de receita para conter o crescimento da dívida",
-          "data_publicacao": "Mon, 07 Dec 2026 13:26:25 +0000",
+          "titulo": "Seguridade social e responsabilidade fiscal",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/seguridade-social-e-responsabilidade-fiscal",
+          "resumo": "Entre dívida pública e direitos sociais, país busca caminho que não sacrifique nenhum dos dois",
+          "data_publicacao": "Tue, 08 Dec 2026 13:35:06 +0000",
           "palavras_chave": [
             "fiscal"
           ]
         },
         {
-          "titulo": "Carf afasta Funrural contra exportadora de grãos que integra grupo Mitsubishi",
-          "link": "https://www.jota.info/tributos/carf-afasta-funrural-contra-exportadora-de-graos-que-integra-grupo-mitsubishi",
-          "resumo": "Conselho conclui que Agrex não poderia ser equiparada a uma fazenda ou a uma produtora rural de atividade única",
-          "data_publicacao": "Mon, 07 Dec 2026 09:55:01 +0000",
+          "titulo": "JOTA Principal | Governo Lula prevê ganho de R$ 100,4 bilhões em 2027 com segunda etapa do ajuste fiscal",
+          "link": "https://www.jota.info/newsletters/jota-principal/governo-lula-preve-ganho-100-bilhoes-ajuste-fiscal",
+          "resumo": "Pacote combina PEC, projeto de lei e decreto, mirando cortes de despesa e aumento de receita",
+          "data_publicacao": "Tue, 08 Dec 2026 13:32:10 +0000",
           "palavras_chave": [
-            "CARF"
+            "fiscal"
           ]
         },
         {
-          "titulo": "O drawback suspensão após a reforma tributária",
-          "link": "https://www.jota.info/opiniao-e-analise/artigos/o-drawback-suspensao-apos-a-reforma-tributaria",
-          "resumo": "É preciso avaliar se o regime continuará sendo um instrumento acessível ou se será reservado a poucas empresas estruturadas",
-          "data_publicacao": "Mon, 07 Dec 2026 08:30:00 +0000",
+          "titulo": "Voto de qualidade em tempos de reforma tributária: do Carf ao CGIBS",
+          "link": "https://www.jota.info/opiniao-e-analise/colunas/macrolitigancia-fiscal/voto-de-qualidade-em-tempos-de-reforma-tributaria-do-carf-ao-cgibs",
+          "resumo": "Entre polêmicas não resolvidas e novidades que impactarão a resolução de litígios fiscais administrativos",
+          "data_publicacao": "Tue, 08 Dec 2026 13:30:42 +0000",
           "palavras_chave": [
-            "Reforma"
+            "CARF",
+            "Reforma",
+            "IBS"
+          ]
+        },
+        {
+          "titulo": "STJ admite bloqueio de ativos antes de citação por edital em execução fiscal",
+          "link": "https://www.jota.info/tributos/stj-admite-bloqueio-de-ativos-antes-de-citacao-por-edital-em-execucao-fiscal",
+          "resumo": "Ministros reconheceram que o juiz pode postergar a citação para priorizar a localização de bens penhoráveis",
+          "data_publicacao": "Tue, 08 Dec 2026 10:18:43 +0000",
+          "palavras_chave": [
+            "fiscal"
           ]
         }
       ]
