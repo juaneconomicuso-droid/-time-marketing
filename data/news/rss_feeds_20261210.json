@@ -1,0 +1,82 @@
+{
+  "data_busca": "2026-12-10T01:21:12.209917",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Senado aprova alíquota de 10,5% para a CBS em 2027",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/senado-aprova-aliquota-de-105-para-a-cbs-em-2027",
+          "resumo": "Por tramitar como projeto de resolução no Senado, o texto não precisa passar pela Câmara nem por sanção presidencial",
+          "data_publicacao": "Wed, 09 Dec 2026 21:48:10 +0000",
+          "palavras_chave": [
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "PEC do ajuste fiscal: quem deve paga, não julga",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/pec-do-ajuste-fiscal-quem-deve-paga-nao-julga",
+          "resumo": "Proposta permite à União suspender precatórios com critérios que ela mesma define",
+          "data_publicacao": "Wed, 09 Dec 2026 17:20:06 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        },
+        {
+          "titulo": "CAE do Senado aprova alíquota proposta por Braga de 10,5% para a CBS em 2027",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/senador-eduardo-braga-propoe-aliquota-de-105-para-a-cbs-em-relatorio",
+          "resumo": "Mudança de alíquota teve como base revisão do hiato de conformidade e dos anos-base",
+          "data_publicacao": "Wed, 09 Dec 2026 16:02:14 +0000",
+          "palavras_chave": [
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Distorção da reforma tributária sobre defensivos pode ser corrigida sem passar pelo Congresso",
+          "link": "https://www.jota.info/coberturas-especiais/distorcao-da-reforma-tributaria-sobre-defensivos-pode-ser-corrigida-sem-passar-pelo-congresso",
+          "resumo": "Renato Gomides, gerente-executivo da CropLife Brasil, explica o impacto da nova regra sobre o caixa dos fabricantes a partir de 1º de janeiro",
+          "data_publicacao": "Wed, 09 Dec 2026 13:54:30 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "JOTA Principal | Congresso vota pacote fiscal do governo e busca mitigar corte de emendas",
+          "link": "https://www.jota.info/newsletters/jota-principal/congresso-vota-pacote-fiscal-governo-lula",
+          "resumo": "Davi Alcolumbre articula no Senado o fim do Fundo Eleitoral e o retorno do financiamento privado de campanhas",
+          "data_publicacao": "Wed, 09 Dec 2026 12:29:55 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "Adubado ou ressecado? O IBS e a CBS no agronegócio",
+          "link": "https://conjur.com.br/2026-dez-09/adubado-ou-ressecado-o-ibs-e-a-cbs-no-agronegocio/",
+          "resumo": "A reforma tributária do consumo (EC 132/2023 e LC 214/2025, alterada pelas LCs 227 e 235/2026) atinge a lógica econômica do agronegócio, setor de ciclos biológicos longos, dependente de insumos e exposto a riscos climáticos e cambiais, cuja competitividade exportadora há décadas se apoia em diferime",
+          "data_publicacao": "Thu, 10 Dec 2026 00:28:02 +0000",
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
