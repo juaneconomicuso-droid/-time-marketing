@@ -1,0 +1,110 @@
+{
+  "data_busca": "2026-12-11T04:14:43.258644",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Câmara reverte restrição a benefício para bancos no PL do ajuste fiscal; projeto vai a sanção",
+          "link": "https://www.jota.info/legislativo/camara-reverte-restricao-a-beneficio-para-bancos-no-pl-do-ajuste-fiscal-projeto-vai-a-sancao",
+          "resumo": "Deputados também derrubaram autorização para o governo reduzir tributação de big techs que prestarem 'serviços essenciais'; veja como ficou o texto",
+          "data_publicacao": "Fri, 11 Dec 2026 03:36:09 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        },
+        {
+          "titulo": "Lula é diplomado presidente pela 4ª e última vez, promete reformas e chama eleição de 2026 de apoteótica",
+          "link": "https://www.jota.info/eleicoes/eleicoes-2026/lula-e-diplomado-presidente-pela-4a-e-ultima-vez-promete-reformas-e-chama-eleicao-de-2026-de-apoteotica",
+          "resumo": "Em solenidade no TSE, presidente relembrou trajetória pessoal e defendeu sistema eleitoral brasileiro",
+          "data_publicacao": "Thu, 10 Dec 2026 22:47:28 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Militar com HIV só pode ser reformado se comprovada incapacidade, decide STF",
+          "link": "https://www.jota.info/stf/do-supremo/militar-com-hiv-so-pode-ser-reformado-se-comprovada-incapacidade-decide-stf",
+          "resumo": "Decisão tem repercussão geral e deve ser aplicada em todo judiciário",
+          "data_publicacao": "Thu, 10 Dec 2026 21:03:32 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Senado aprova PL do ajuste fiscal, que volta à Câmara; veja o que mudou",
+          "link": "https://www.jota.info/legislativo/senado-aprova-pl-do-ajuste-fiscal-que-volta-a-camara-veja-o-que-mudou",
+          "resumo": "Mudanças do Senado permitem ao governo reduzir taxação das gigantes digitais para prestadores de ‘serviços essenciais’; benefício para bancos fica restrito a crédito rural com inadimplência",
+          "data_publicacao": "Thu, 10 Dec 2026 20:40:01 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        },
+        {
+          "titulo": "Senado aprova PEC do ajuste fiscal com economia quase R$ 20 bi menor que a prevista",
+          "link": "https://www.jota.info/legislativo/senado-aprova-pec-do-ajuste-fiscal-e-texto-sera-votado-ainda-nesta-quinta-na-camara",
+          "resumo": "Texto reduz corte nas emendas parlamentares, poupa Fundeb e Fundo Partidário e prevê volta do financiamento empresarial de campanhas eleitorais após 11 anos",
+          "data_publicacao": "Thu, 10 Dec 2026 16:13:42 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        },
+        {
+          "titulo": "Reforma tributária vai pressionar caixa da indústria de defensivos no Brasil",
+          "link": "https://www.jota.info/coberturas-especiais/reforma-tributaria-vai-pressionar-caixa-da-industria-de-defensivos-no-brasil",
+          "resumo": "Corteva, Syngenta e Sindiveg afirmam que a regra que tributa integralmente o ingrediente ativo importado desincentiva a fabricação do produto no país",
+          "data_publicacao": "Thu, 10 Dec 2026 15:03:01 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Fazenda exclui IBS e CBS da base de cálculo do IPI",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/fazenda-exclui-ibs-e-cbs-da-base-de-calculo-do-ipi",
+          "resumo": "Em parecer, Ministério da Fazenda e PGFN defendem que os tributos devem ser calculados 'por fora' dos preços",
+          "data_publicacao": "Thu, 10 Dec 2026 13:14:01 +0000",
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "Cashback do IBS e da CBS e a sua relação como o federalismo",
+          "link": "https://conjur.com.br/2026-dez-10/cashback-do-ibs-e-da-cbs-um-olhar-a-luz-do-federalismo/",
+          "resumo": "A reforma tributária do consumo trouxe para o texto constitucional a devolução personalizada do IBS e da CBS, o chamado cashback. Prevista pela Emenda Constitucional 132/2023 (artigos 156-A, § 5º, VIII, e 195, § 18, da CF/88), a medida parte da premissa, bem estabelecida na literatura, de que a trib",
+          "data_publicacao": "Fri, 11 Dec 2026 00:24:03 +0000",
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "STF proíbe reforma automática de militar com HIV que não apresenta sintomas",
+          "link": "https://conjur.com.br/2026-dez-10/stf-proibe-reforma-automatica-de-militar-com-hiv-que-nao-apresenta-sintomas/",
+          "resumo": "O Plenário do Supremo Tribunal Federal decidiu, nesta quinta-feira (10/12), que militares com o vírus HIV que não apresentam sintomas da Aids não podem ser transferidos obrigatoriamente para a inatividade apenas em razão do diagnóstico. A decisão tem repercussão geral (Tema 1.310).  Por unanimidade,",
+          "data_publicacao": "Thu, 10 Dec 2026 22:45:11 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
