@@ -1,0 +1,80 @@
+{
+  "data_busca": "2026-12-12T03:59:45.035755",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "J&F praticou pejotização indevida em contrato com ex-ministro Henrique Meirelles, diz Carf",
+          "link": "https://www.jota.info/tributos/jf-praticou-pejotizacao-indevida-em-contrato-com-ex-ministro-henrique-meirelles-diz-carf",
+          "resumo": "Em processo milionário, Carf concluiu que empresa de consultoria era de fachada e quem executou trabalhos foi o próprio Meirelles",
+          "data_publicacao": "Fri, 11 Dec 2026 20:34:56 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "CNS pede ao Supremo adiamento e noventena para a CBS em 2027",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/cns-pede-ao-supremo-adiamento-e-noventena-para-a-cbs-em-2027",
+          "resumo": "A cobrança integral do novo tributo está prevista para 1º de janeiro de 2027",
+          "data_publicacao": "Fri, 11 Dec 2026 18:17:10 +0000",
+          "palavras_chave": [
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "JOTA Principal | Aprovação a jato de pacote fiscal dá sinais sobre governabilidade de Lula 4",
+          "link": "https://www.jota.info/newsletters/jota-principal/aprovacao-pacote-fiscal-governabilidade-lula-4",
+          "resumo": "Câmara aprovou projeto de lei que faz parte da segunda etapa do ajuste enviado pelo governo",
+          "data_publicacao": "Fri, 11 Dec 2026 14:23:23 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        },
+        {
+          "titulo": "Carf mantém cobrança de PIS/Cofins-Importação sobre combustíveis na ZFM",
+          "link": "https://www.jota.info/tributos/carf-mantem-cobranca-de-pis-cofins-importacao-sobre-combustiveis-na-zfm",
+          "resumo": "Caso envolve empresa que atua no fornecimento de energia usada na Zona Franca de Manaus",
+          "data_publicacao": "Fri, 11 Dec 2026 09:22:38 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "A reforma tributária e a responsabilidade das instituições",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/a-reforma-tributaria-e-a-responsabilidade-das-instituicoes",
+          "resumo": "Sucesso depende de clareza sobre o que se paga e o que o Estado entrega, e de uma jurisprudência construída com respeito às escolhas do Congresso",
+          "data_publicacao": "Fri, 11 Dec 2026 08:10:25 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Câmara reverte restrição a benefício para bancos no PL do ajuste fiscal; projeto vai a sanção",
+          "link": "https://www.jota.info/legislativo/camara-reverte-restricao-a-beneficio-para-bancos-no-pl-do-ajuste-fiscal-projeto-vai-a-sancao",
+          "resumo": "Deputados também derrubaram autorização para o governo reduzir tributação de big techs que prestarem 'serviços essenciais'; veja como ficou o texto",
+          "data_publicacao": "Fri, 11 Dec 2026 03:36:09 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
