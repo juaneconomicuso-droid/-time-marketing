@@ -1,0 +1,71 @@
+{
+  "data_busca": "2026-12-13T02:37:30.645940",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Carf mantém tributação de transferência entre empresas offshore",
+          "link": "https://www.jota.info/tributos/carf-mantem-tributacao-de-transferencia-entre-empresas-offshore",
+          "resumo": "Conselho valida IRPF sobre valores enviados de empresas nas Ilhas Virgens Britânicas para outra nas Ilhas Cayman",
+          "data_publicacao": "Sat, 12 Dec 2026 09:46:17 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "J&F praticou pejotização indevida em contrato com ex-ministro Henrique Meirelles, diz Carf",
+          "link": "https://www.jota.info/tributos/jf-praticou-pejotizacao-indevida-em-contrato-com-ex-ministro-henrique-meirelles-diz-carf",
+          "resumo": "Em processo milionário, Carf concluiu que empresa de consultoria era de fachada e quem executou trabalhos foi o próprio Meirelles",
+          "data_publicacao": "Fri, 11 Dec 2026 20:34:56 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "CNS pede ao Supremo adiamento e noventena para a CBS em 2027",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/cns-pede-ao-supremo-adiamento-e-noventena-para-a-cbs-em-2027",
+          "resumo": "A cobrança integral do novo tributo está prevista para 1º de janeiro de 2027",
+          "data_publicacao": "Fri, 11 Dec 2026 18:17:10 +0000",
+          "palavras_chave": [
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "JOTA Principal | Aprovação a jato de pacote fiscal dá sinais sobre governabilidade de Lula 4",
+          "link": "https://www.jota.info/newsletters/jota-principal/aprovacao-pacote-fiscal-governabilidade-lula-4",
+          "resumo": "Câmara aprovou projeto de lei que faz parte da segunda etapa do ajuste enviado pelo governo",
+          "data_publicacao": "Fri, 11 Dec 2026 14:23:23 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        },
+        {
+          "titulo": "Carf mantém cobrança de PIS/Cofins-Importação sobre combustíveis na ZFM",
+          "link": "https://www.jota.info/tributos/carf-mantem-cobranca-de-pis-cofins-importacao-sobre-combustiveis-na-zfm",
+          "resumo": "Caso envolve empresa que atua no fornecimento de energia usada na Zona Franca de Manaus",
+          "data_publicacao": "Fri, 11 Dec 2026 09:22:38 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
