@@ -1,0 +1,72 @@
+{
+  "data_busca": "2026-12-14T02:22:23.640856",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Reforma do Código Civil: o adiamento como oportunidade",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-do-codigo-civil-o-adiamento-como-oportunidade",
+          "resumo": "Novo cronograma do Senado para o PL 4/2025 pode ser usado para aprimorar regras sobre contratos e obrigações",
+          "data_publicacao": "Sun, 13 Dec 2026 08:30:50 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Carf mantém tributação de transferência entre empresas offshore",
+          "link": "https://www.jota.info/tributos/carf-mantem-tributacao-de-transferencia-entre-empresas-offshore",
+          "resumo": "Conselho valida IRPF sobre valores enviados de empresas nas Ilhas Virgens Britânicas para outra nas Ilhas Cayman",
+          "data_publicacao": "Sat, 12 Dec 2026 09:46:17 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "J&F praticou pejotização indevida em contrato com ex-ministro Henrique Meirelles, diz Carf",
+          "link": "https://www.jota.info/tributos/jf-praticou-pejotizacao-indevida-em-contrato-com-ex-ministro-henrique-meirelles-diz-carf",
+          "resumo": "Em processo milionário, Carf concluiu que empresa de consultoria era de fachada e quem executou trabalhos foi o próprio Meirelles",
+          "data_publicacao": "Fri, 11 Dec 2026 20:34:56 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "CNS pede ao Supremo adiamento e noventena para a CBS em 2027",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/cns-pede-ao-supremo-adiamento-e-noventena-para-a-cbs-em-2027",
+          "resumo": "A cobrança integral do novo tributo está prevista para 1º de janeiro de 2027",
+          "data_publicacao": "Fri, 11 Dec 2026 18:17:10 +0000",
+          "palavras_chave": [
+            "CBS"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "Reforma tributária: fúria arrecadatória e legitimidade democrática",
+          "link": "https://conjur.com.br/2026-dez-13/reforma-tributaria-entre-a-furia-arrecadatoria-e-a-legitimidade-democratica/",
+          "resumo": "Às vésperas do encerramento de 2026, o poder público continua a promover alterações normativas destinadas à implantação de uma das mais profundas reformas tributárias da história republicana brasileira. Em 2 de dezembro, foram editados o Decreto nº 13.194 e a Resolução nº 23 do Comitê Gestor do Impo",
+          "data_publicacao": "Sun, 13 Dec 2026 18:24:51 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
