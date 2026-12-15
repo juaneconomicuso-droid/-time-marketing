@@ -1,0 +1,35 @@
+{
+  "data_busca": "2026-12-15T08:22:52.955235",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": []
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "Mendonça vê risco de ‘enxurrada de processos’ com a reforma tributária",
+          "link": "https://conjur.com.br/2026-dez-14/mendonca-fala-em-risco-de-enxurrada-de-processos-com-a-reforma-tributaria/",
+          "resumo": "O ministro André Mendonça, do Supremo Tribunal Federal, fez duras críticas à transição da reforma tributária do consumo e alertou tributaristas para o risco de uma “enxurrada de processos” no Judiciário. Para o magistrado, as indefinições sobre a adaptação ao novo sistema podem fazer com que ele, cr",
+          "data_publicacao": "Mon, 14 Dec 2026 23:52:29 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
