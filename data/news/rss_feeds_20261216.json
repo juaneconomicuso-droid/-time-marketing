@@ -1,0 +1,81 @@
+{
+  "data_busca": "2026-12-16T04:58:27.306155",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Imposto Seletivo pode favorecer equilíbrio fiscal entre diferentes setores",
+          "link": "https://www.jota.info/coberturas-especiais/imposto-seletivo-pode-favorecer-equilibrio-fiscal-entre-diferentes-setores",
+          "resumo": "Encontro promovido pela ACT Promoção da Saúde aponta que o tributo pode reduzir a carga de outros produtos",
+          "data_publicacao": "Tue, 15 Dec 2026 22:15:19 +0000",
+          "palavras_chave": [
+            "imposto",
+            "fiscal"
+          ]
+        },
+        {
+          "titulo": "Especialistas defendem Imposto Seletivo para prevenir doenças e reduzir custos no SUS",
+          "link": "https://www.jota.info/coberturas-especiais/especialistas-defendem-imposto-seletivo-para-prevenir-doencas-e-reduzir-custos-no-sus",
+          "resumo": "Encontro promovido pela ACT Promoção da Saúde apontou a política tributária como uma das medidas mais eficazes para diminuir o consumo de produtos nocivos",
+          "data_publicacao": "Tue, 15 Dec 2026 18:29:04 +0000",
+          "palavras_chave": [
+            "imposto"
+          ]
+        },
+        {
+          "titulo": "CNI calcula que pacote fiscal deve segurar gastos, mas considera parte do impacto incerta",
+          "link": "https://www.jota.info/tributos-e-empresas/mercado/cni-calcula-que-pacote-fiscal-deve-segurar-gastos-mas-considera-parte-do-impacto-incerta",
+          "resumo": "Entidade estima endividamento público de 87,5% do PIB em 2027 e aponta que R$ 36,9 bilhões da economia de despesa dependem de medidas de resultado duvidoso",
+          "data_publicacao": "Tue, 15 Dec 2026 17:42:42 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        },
+        {
+          "titulo": "STJ garante alíquota reduzida de IRPJ e CSLL para cirurgias odontológicas",
+          "link": "https://www.jota.info/saude/stj-garante-aliquota-reduzida-de-irpj-e-csll-para-cirurgias-odontologicas",
+          "resumo": "Decisão se deu no rito dos repetitivos, o que vincula demais instâncias do Judiciário e do administrativo fiscal",
+          "data_publicacao": "Tue, 15 Dec 2026 13:02:51 +0000",
+          "palavras_chave": [
+            "IRPJ"
+          ]
+        },
+        {
+          "titulo": "Carf nega amortização de ágio em redução de capital",
+          "link": "https://www.jota.info/tributos/carf-nega-amortizacao-de-agio-em-reducao-de-capital",
+          "resumo": "Caso envolve compra das ações da Latasa em 2003. Empresa buscava deduzir 50% dos valores da base do IRPJ/CSLL",
+          "data_publicacao": "Tue, 15 Dec 2026 09:34:31 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "Cide-Digital, um tributo que já nasce inconstitucional",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/cide-digital-um-tributo-que-ja-nasce-inconstitucional",
+          "resumo": "Tributo aprovado pelo Congresso fere a EC 132, não tem natureza de Cide e deve parar no STF",
+          "data_publicacao": "Tue, 15 Dec 2026 08:30:12 +0000",
+          "palavras_chave": [
+            "tributo"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
