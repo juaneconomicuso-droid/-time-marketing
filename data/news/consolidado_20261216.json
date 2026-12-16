@@ -1,8 +1,92 @@
 {
-  "data_consolidacao": "2026-12-16T05:00:43.798761",
-  "total_fontes": 7,
-  "total_noticias": 6,
+  "data_consolidacao": "2026-12-16T20:11:34.931074",
+  "total_fontes": 14,
+  "total_noticias": 19,
   "fontes": [
+    {
+      "fonte": "Tributário nos Bastidores",
+      "noticias": [
+        {
+          "titulo": "ADI: Toffoli indefere liminar para adiar início da reforma tributária",
+          "link": "https://tributarionosbastidores.com.br/2026/12/adi-toffoli-indefere-liminar-para-adiar-inicio-da-reforma-tributaria/",
+          "resumo": "",
+          "data_publicacao": null,
+          "palavras_chave": [
+            "Reforma Tributária"
+          ]
+        },
+        {
+          "titulo": "Venda de Imóveis em 2027: Como Pagar Menos IBS, CBS e IR",
+          "link": "https://tributarionosbastidores.com.br/2026/12/venda-de-imoveis-em-2027-como-pagar-menos-ibs-cbs-e-ir/",
+          "resumo": "",
+          "data_publicacao": null,
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Parecer da PGFN auxilia ações que tratam da exclusão do IBS e CBS nas bases ICMS e do ISS",
+          "link": "https://tributarionosbastidores.com.br/2026/12/parecer-da-pgfn-auxilia-acoes-que-tratam-da-exclusao-do-ibs-e-cbs-nas-bases-icms-e-do-iss/",
+          "resumo": "",
+          "data_publicacao": null,
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "ADI questiona a cobrança da CBS e do IBS sem regulamentação completa e pede suspensão da nova etapa.",
+          "link": "https://tributarionosbastidores.com.br/2026/11/adi-questiona-a-cobranca-da-cbs-e-do-ibs-sem-regulamentacao-completa-e-pede-suspensao-da-nova-etapa/",
+          "resumo": "",
+          "data_publicacao": null,
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Reforma tributária cala o contribuinte: questionar ilegalidades ou inconstitucionalidades do IBS e da CBS pode se tornar impraticável",
+          "link": "https://tributarionosbastidores.com.br/2026/11/reforma-tributaria-cala-o-contribuinte-questionar-ilegalidades-ou-inconstitucionalidades-do-ibs-e-da-cbs-pode-se-tornar-impraticavel/",
+          "resumo": "",
+          "data_publicacao": null,
+          "palavras_chave": [
+            "Reforma Tributária",
+            "IBS",
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Reforma Tributária: PNCT regula procedimentos em caso de incerteza quanto às novas normas tributárias",
+          "link": "https://tributarionosbastidores.com.br/2026/12/reforma-tributaria-pnct-regula-procedimentos-em-caso-de-incerteza-quanto-as-novas-normas-tributarias/",
+          "resumo": "",
+          "data_publicacao": null,
+          "palavras_chave": [
+            "Reforma Tributária"
+          ]
+        },
+        {
+          "titulo": "TJSP suspende 10 liminares que afastavam a inclusão do IBS e da CBS na base do ICMS",
+          "link": "https://tributarionosbastidores.com.br/2026/11/tjsp-suspende-10-liminares-que-afastavam-a-inclusao-do-ibs-e-da-cbs-na-base-do-icms/",
+          "resumo": "",
+          "data_publicacao": null,
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Liminar determina a exclusão do IBS e CBS da base de cálculo do ISS",
+          "link": "https://tributarionosbastidores.com.br/2026/11/liminar-determina-a-exclusao-do-ibs-e-cbs-da-base-de-calculo-do-iss/",
+          "resumo": "",
+          "data_publicacao": null,
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        }
+      ]
+    },
     {
       "fonte": "JOTA",
       "noticias": []
@@ -89,6 +173,83 @@
     },
     {
       "fonte": "Tributário nos Bastidores",
+      "noticias": []
+    },
+    {
+      "fonte": "JOTA",
+      "noticias": []
+    },
+    {
+      "fonte": "Conjur",
+      "noticias": []
+    },
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Dias Toffoli nega liminar para adiar cobrança da CBS e do IBS em 2027",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-nega-liminar-para-adiar-cobranca-da-cbs-e-do-ibs-em-2027",
+          "resumo": "Decisão será submetida ao referendo do plenário virtual a partir das 11 horas de quinta-feira (17/12)",
+          "data_publicacao": "Wed, 16 Dec 2026 12:45:41 +0000",
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Pedido de quebra de sigilo sem fundamentação não afasta obrigação de banco, diz Carf",
+          "link": "https://www.jota.info/tributos/pedido-de-quebra-de-sigilo-sem-fundamentacao-nao-afasta-obrigacao-de-banco-diz-carf",
+          "resumo": "Conselho mantém multa isolada por atraso nas respostas de três pedidos da Receita Federal",
+          "data_publicacao": "Wed, 16 Dec 2026 09:36:38 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "O ajuste fiscal que entra pela porta da reforma do consumo",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/o-ajuste-fiscal-que-entra-pela-porta-da-reforma-do-consumo",
+          "resumo": "EC 143/26 condiciona a compensação, adia o Imposto Seletivo e cria uma Cide-Digital; princípios da EC 132 ficam pelo caminho",
+          "data_publicacao": "Wed, 16 Dec 2026 08:30:33 +0000",
+          "palavras_chave": [
+            "Reforma",
+            "fiscal"
+          ]
+        },
+        {
+          "titulo": "SAF ou associação: a conta tributária dos clubes de futebol depois da reforma",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/saf-ou-associacao-a-conta-tributaria-dos-clubes-de-futebol-depois-da-reforma",
+          "resumo": "Em cenário hipotético para 2033, o Clube-Associação suporta menos tributos do que a SAF",
+          "data_publicacao": "Wed, 16 Dec 2026 08:10:58 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "Reforma tributária e reequilíbrio contratual na visão do TCU: mais rigor na prova, não nos requisitos legais",
+          "link": "https://conjur.com.br/2026-dez-16/reforma-tributaria-e-reequilibrio-contratual-na-visao-do-tcu-mais-rigor-na-prova-nao-nos-requisitos-legais/",
+          "resumo": "Os contratos administrativos entram em 2027 com parâmetros concretos para o reequilíbrio decorrente da reforma tributária. No Acórdão 3.290/26, de 2 de dezembro, o Plenário do TCU definiu referenciais para examinar orçamentos, pesquisas de preços e reequilíbrios de contratos de serviços terceirizado",
+          "data_publicacao": "Wed, 16 Dec 2026 18:18:10 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
       "noticias": []
     }
   ]

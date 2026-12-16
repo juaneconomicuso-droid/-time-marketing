@@ -1,63 +1,46 @@
 {
-  "data_busca": "2026-12-16T04:58:27.306155",
+  "data_busca": "2026-12-16T20:11:32.127534",
   "fontes": [
     {
       "fonte": "JOTA",
       "feed_url": "https://www.jota.info/feed",
       "noticias": [
         {
-          "titulo": "Imposto Seletivo pode favorecer equilíbrio fiscal entre diferentes setores",
-          "link": "https://www.jota.info/coberturas-especiais/imposto-seletivo-pode-favorecer-equilibrio-fiscal-entre-diferentes-setores",
-          "resumo": "Encontro promovido pela ACT Promoção da Saúde aponta que o tributo pode reduzir a carga de outros produtos",
-          "data_publicacao": "Tue, 15 Dec 2026 22:15:19 +0000",
+          "titulo": "Dias Toffoli nega liminar para adiar cobrança da CBS e do IBS em 2027",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-nega-liminar-para-adiar-cobranca-da-cbs-e-do-ibs-em-2027",
+          "resumo": "Decisão será submetida ao referendo do plenário virtual a partir das 11 horas de quinta-feira (17/12)",
+          "data_publicacao": "Wed, 16 Dec 2026 12:45:41 +0000",
           "palavras_chave": [
-            "imposto",
-            "fiscal"
+            "IBS",
+            "CBS"
           ]
         },
         {
-          "titulo": "Especialistas defendem Imposto Seletivo para prevenir doenças e reduzir custos no SUS",
-          "link": "https://www.jota.info/coberturas-especiais/especialistas-defendem-imposto-seletivo-para-prevenir-doencas-e-reduzir-custos-no-sus",
-          "resumo": "Encontro promovido pela ACT Promoção da Saúde apontou a política tributária como uma das medidas mais eficazes para diminuir o consumo de produtos nocivos",
-          "data_publicacao": "Tue, 15 Dec 2026 18:29:04 +0000",
-          "palavras_chave": [
-            "imposto"
-          ]
-        },
-        {
-          "titulo": "CNI calcula que pacote fiscal deve segurar gastos, mas considera parte do impacto incerta",
-          "link": "https://www.jota.info/tributos-e-empresas/mercado/cni-calcula-que-pacote-fiscal-deve-segurar-gastos-mas-considera-parte-do-impacto-incerta",
-          "resumo": "Entidade estima endividamento público de 87,5% do PIB em 2027 e aponta que R$ 36,9 bilhões da economia de despesa dependem de medidas de resultado duvidoso",
-          "data_publicacao": "Tue, 15 Dec 2026 17:42:42 +0000",
-          "palavras_chave": [
-            "fiscal"
-          ]
-        },
-        {
-          "titulo": "STJ garante alíquota reduzida de IRPJ e CSLL para cirurgias odontológicas",
-          "link": "https://www.jota.info/saude/stj-garante-aliquota-reduzida-de-irpj-e-csll-para-cirurgias-odontologicas",
-          "resumo": "Decisão se deu no rito dos repetitivos, o que vincula demais instâncias do Judiciário e do administrativo fiscal",
-          "data_publicacao": "Tue, 15 Dec 2026 13:02:51 +0000",
-          "palavras_chave": [
-            "IRPJ"
-          ]
-        },
-        {
-          "titulo": "Carf nega amortização de ágio em redução de capital",
-          "link": "https://www.jota.info/tributos/carf-nega-amortizacao-de-agio-em-reducao-de-capital",
-          "resumo": "Caso envolve compra das ações da Latasa em 2003. Empresa buscava deduzir 50% dos valores da base do IRPJ/CSLL",
-          "data_publicacao": "Tue, 15 Dec 2026 09:34:31 +0000",
+          "titulo": "Pedido de quebra de sigilo sem fundamentação não afasta obrigação de banco, diz Carf",
+          "link": "https://www.jota.info/tributos/pedido-de-quebra-de-sigilo-sem-fundamentacao-nao-afasta-obrigacao-de-banco-diz-carf",
+          "resumo": "Conselho mantém multa isolada por atraso nas respostas de três pedidos da Receita Federal",
+          "data_publicacao": "Wed, 16 Dec 2026 09:36:38 +0000",
           "palavras_chave": [
             "CARF"
           ]
         },
         {
-          "titulo": "Cide-Digital, um tributo que já nasce inconstitucional",
-          "link": "https://www.jota.info/opiniao-e-analise/artigos/cide-digital-um-tributo-que-ja-nasce-inconstitucional",
-          "resumo": "Tributo aprovado pelo Congresso fere a EC 132, não tem natureza de Cide e deve parar no STF",
-          "data_publicacao": "Tue, 15 Dec 2026 08:30:12 +0000",
+          "titulo": "O ajuste fiscal que entra pela porta da reforma do consumo",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/o-ajuste-fiscal-que-entra-pela-porta-da-reforma-do-consumo",
+          "resumo": "EC 143/26 condiciona a compensação, adia o Imposto Seletivo e cria uma Cide-Digital; princípios da EC 132 ficam pelo caminho",
+          "data_publicacao": "Wed, 16 Dec 2026 08:30:33 +0000",
           "palavras_chave": [
-            "tributo"
+            "Reforma",
+            "fiscal"
+          ]
+        },
+        {
+          "titulo": "SAF ou associação: a conta tributária dos clubes de futebol depois da reforma",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/saf-ou-associacao-a-conta-tributaria-dos-clubes-de-futebol-depois-da-reforma",
+          "resumo": "Em cenário hipotético para 2033, o Clube-Associação suporta menos tributos do que a SAF",
+          "data_publicacao": "Wed, 16 Dec 2026 08:10:58 +0000",
+          "palavras_chave": [
+            "Reforma"
           ]
         }
       ]
@@ -65,7 +48,17 @@
     {
       "fonte": "Conjur",
       "feed_url": "https://www.conjur.com.br/feed/",
-      "noticias": []
+      "noticias": [
+        {
+          "titulo": "Reforma tributária e reequilíbrio contratual na visão do TCU: mais rigor na prova, não nos requisitos legais",
+          "link": "https://conjur.com.br/2026-dez-16/reforma-tributaria-e-reequilibrio-contratual-na-visao-do-tcu-mais-rigor-na-prova-nao-nos-requisitos-legais/",
+          "resumo": "Os contratos administrativos entram em 2027 com parâmetros concretos para o reequilíbrio decorrente da reforma tributária. No Acórdão 3.290/26, de 2 de dezembro, o Plenário do TCU definiu referenciais para examinar orçamentos, pesquisas de preços e reequilíbrios de contratos de serviços terceirizado",
+          "data_publicacao": "Wed, 16 Dec 2026 18:18:10 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
     },
     {
       "fonte": "Tributário.com.br",
