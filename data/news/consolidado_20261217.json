@@ -1,0 +1,77 @@
+{
+  "data_consolidacao": "2026-12-17T17:08:15.234667",
+  "total_fontes": 7,
+  "total_noticias": 4,
+  "fontes": [
+    {
+      "fonte": "Tributário nos Bastidores",
+      "noticias": []
+    },
+    {
+      "fonte": "JOTA",
+      "noticias": []
+    },
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Receita regulamenta uso de créditos de PIS/Cofins para abater CBS",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/receita-regulamenta-como-sera-o-uso-de-creditos-de-pis-cofins-para-abater-cbs",
+          "resumo": "IN cria pedido prévio para aproveitamento dos saldos credores; advogados apontam restrições para créditos judiciais e riscos de fluxo de caixa",
+          "data_publicacao": "Thu, 17 Dec 2026 12:58:55 +0000",
+          "palavras_chave": [
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Contencioso tributário brasileiro e uma leitura a partir do relatório da OCDE",
+          "link": "https://www.jota.info/opiniao-e-analise/colunas/radar-reforma-tributaria/contencioso-tributario-brasileiro-e-uma-leitura-a-partir-do-relatorio-da-ocde",
+          "resumo": "Por que a capacidade de administrar controvérsias deve integrar a avaliação do sucesso da reforma tributária brasileira",
+          "data_publicacao": "Thu, 17 Dec 2026 08:25:01 +0000",
+          "palavras_chave": [
+            "tributário"
+          ]
+        },
+        {
+          "titulo": "O custo social do adiamento da reforma tributária",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
+          "resumo": "Debate sobre prazos de adaptação do setor produtivo precisa incorporar impacto redistributivo da devolução de impostos aos mais pobres",
+          "data_publicacao": "Thu, 17 Dec 2026 08:10:15 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "Advocacia Dias de Souza tem nova sócia, doutora em Direito Tributário",
+          "link": "https://conjur.com.br/2026-dez-17/advocacia-dias-de-souza-tem-nova-socia/",
+          "resumo": "A advogada Tarsila Ribeiro Marques Fernandes acaba de se tornar sócia da Advocacia Dias de Souza (de Brasília-DF). Coordenadora científica da pós-graduação em Direito Tributário do IDP, ela é Doutora em Direito Tributário pela Radboud University (Holanda), Mestre em Direito Tributário pela Universid",
+          "data_publicacao": "Thu, 17 Dec 2026 15:00:12 +0000",
+          "palavras_chave": [
+            "tributário"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    },
+    {
+      "fonte": "Conjur",
+      "noticias": []
+    }
+  ]
+}
