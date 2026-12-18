@@ -1,0 +1,84 @@
+{
+  "data_busca": "2026-12-18T16:39:42.445815",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Governo alega bomba fiscal e consegue barrar reajuste do Simples",
+          "link": "https://www.jota.info/legislativo/governo-alega-bomba-fiscal-e-consegue-barrar-reajuste-do-simples",
+          "resumo": "Impacto estimado do projeto ia de R$ 20 bilhões a R$ 100 bilhões por ano; relator não foi reeleito e Casa terá de indicar novo nome",
+          "data_publicacao": "Fri, 18 Dec 2026 14:01:07 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        },
+        {
+          "titulo": "Setor de saneamento teme bitributação e aumento de preços com a reforma tributária em 2027",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/setor-de-saneamento-teme-bitributacao-e-aumento-de-precos-com-a-reforma-tributaria-em-2027",
+          "resumo": "Associação envia ofícios ao governo e pede medidas emergenciais sobre cashback e cobrança da CBS em janeiro",
+          "data_publicacao": "Fri, 18 Dec 2026 13:07:29 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Carf mantém cobranças de IRPJ e CSLL por transferência de ágio",
+          "link": "https://www.jota.info/tributos/carf-mantem-cobrancas-de-irpj-e-csll-por-transferencia-de-agio",
+          "resumo": "Exclusões das bases de cálculo dos tributos foram realizadas por uma empresa que não participou do evento societário",
+          "data_publicacao": "Fri, 18 Dec 2026 10:02:45 +0000",
+          "palavras_chave": [
+            "CARF",
+            "IRPJ"
+          ]
+        },
+        {
+          "titulo": "Reforma tributária e contratos públicos: o desafio do reequilíbrio",
+          "link": "https://www.jota.info/opiniao-e-analise/colunas/women-in-tax-brazil/reforma-tributaria-e-contratos-publicos-o-desafio-do-reequilibrio",
+          "resumo": "LC 214/2025 fixa critérios e prazo de 90 dias para a revisão de contratos diante da reforma",
+          "data_publicacao": "Fri, 18 Dec 2026 08:00:48 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
+          "link": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
+          "resumo": "Ministros validaram a liminar do ministro Dias Toffoli; com o resultado, CBS começa a valer em 1º de janeiro",
+          "data_publicacao": "Thu, 17 Dec 2026 23:48:41 +0000",
+          "palavras_chave": [
+            "Reforma",
+            "IBS",
+            "CBS"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "Cidades com até 65 mil habitantes não precisarão comprovar regularidade fiscal",
+          "link": "https://conjur.com.br/2026-dez-18/cidades-com-ate-65-mil-habitantes-nao-precisarao-comprovar-regularidade-fiscal/",
+          "resumo": "Os municípios de até 65 mil habitantes serão dispensados de comprovar que estão em dia quanto ao pagamento de tributos, empréstimos e financiamentos devidos ao ente transferidor, bem como quanto à prestação de contas de recursos anteriormente dele recebidos. Isso porque o Congresso Nacional decidiu,",
+          "data_publicacao": "Fri, 18 Dec 2026 14:00:59 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
