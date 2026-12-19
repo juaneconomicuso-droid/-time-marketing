@@ -1,0 +1,147 @@
+{
+  "data_consolidacao": "2026-12-19T15:44:05.927636",
+  "total_fontes": 7,
+  "total_noticias": 11,
+  "fontes": [
+    {
+      "fonte": "Tributário nos Bastidores",
+      "noticias": [
+        {
+          "titulo": "CBS – Receita restringe a compensação de créditos – Parecer Cosit",
+          "link": "https://tributarionosbastidores.com.br/2026/12/cbs-receita-restringe-a-compensacao-de-creditos-parecer-cosit/",
+          "resumo": "",
+          "data_publicacao": null,
+          "palavras_chave": [
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "ADI: Toffoli indefere liminar para adiar início da reforma tributária",
+          "link": "https://tributarionosbastidores.com.br/2026/12/adi-toffoli-indefere-liminar-para-adiar-inicio-da-reforma-tributaria/",
+          "resumo": "",
+          "data_publicacao": null,
+          "palavras_chave": [
+            "Reforma Tributária"
+          ]
+        },
+        {
+          "titulo": "Venda de Imóveis em 2027: Como Pagar Menos IBS, CBS e IR",
+          "link": "https://tributarionosbastidores.com.br/2026/12/venda-de-imoveis-em-2027-como-pagar-menos-ibs-cbs-e-ir/",
+          "resumo": "",
+          "data_publicacao": null,
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Reforma Tributária: PNCT regula procedimentos em caso de incerteza quanto às novas normas tributárias",
+          "link": "https://tributarionosbastidores.com.br/2026/12/reforma-tributaria-pnct-regula-procedimentos-em-caso-de-incerteza-quanto-as-novas-normas-tributarias/",
+          "resumo": "",
+          "data_publicacao": null,
+          "palavras_chave": [
+            "Reforma Tributária"
+          ]
+        },
+        {
+          "titulo": "ADI questiona a cobrança da CBS e do IBS sem regulamentação completa e pede suspensão da nova etapa.",
+          "link": "https://tributarionosbastidores.com.br/2026/11/adi-questiona-a-cobranca-da-cbs-e-do-ibs-sem-regulamentacao-completa-e-pede-suspensao-da-nova-etapa/",
+          "resumo": "",
+          "data_publicacao": null,
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Reforma tributária cala o contribuinte: questionar ilegalidades ou inconstitucionalidades do IBS e da CBS pode se tornar impraticável",
+          "link": "https://tributarionosbastidores.com.br/2026/11/reforma-tributaria-cala-o-contribuinte-questionar-ilegalidades-ou-inconstitucionalidades-do-ibs-e-da-cbs-pode-se-tornar-impraticavel/",
+          "resumo": "",
+          "data_publicacao": null,
+          "palavras_chave": [
+            "Reforma Tributária",
+            "IBS",
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Parecer da PGFN auxilia ações que tratam da exclusão do IBS e CBS nas bases ICMS e do ISS",
+          "link": "https://tributarionosbastidores.com.br/2026/12/parecer-da-pgfn-auxilia-acoes-que-tratam-da-exclusao-do-ibs-e-cbs-nas-bases-icms-e-do-iss/",
+          "resumo": "",
+          "data_publicacao": null,
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "TJSP suspende 10 liminares que afastavam a inclusão do IBS e da CBS na base do ICMS",
+          "link": "https://tributarionosbastidores.com.br/2026/11/tjsp-suspende-10-liminares-que-afastavam-a-inclusao-do-ibs-e-da-cbs-na-base-do-icms/",
+          "resumo": "",
+          "data_publicacao": null,
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/sete-unidades-federativas-defendem-inclusao-do-ibs-e-da-cbs-na-base-do-icms-em-2027",
+          "resumo": "Entre as capitais, apenas São Paulo se manifestou pela inclusão dos novos tributos na base do ISS",
+          "data_publicacao": "Sat, 19 Dec 2026 13:12:56 +0000",
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Carf mantém contribuição previdenciária por atuação de médicos em sociedade em conta de participação",
+          "link": "https://www.jota.info/tributos/carf-mantem-contribuicao-previdenciaria-por-atuacao-de-medicos-em-sociedade-em-conta-de-participacao",
+          "resumo": "Colegiado entendeu que participação dos médicos configurava prestação de serviço a hospital",
+          "data_publicacao": "Sat, 19 Dec 2026 09:19:22 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "Governo alega bomba fiscal e consegue barrar reajuste do Simples",
+          "link": "https://www.jota.info/legislativo/governo-alega-bomba-fiscal-e-consegue-barrar-reajuste-do-simples",
+          "resumo": "Impacto estimado do projeto ia de R$ 20 bilhões a R$ 100 bilhões por ano; relator não foi reeleito e Casa terá de indicar novo nome",
+          "data_publicacao": "Fri, 18 Dec 2026 14:01:07 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    },
+    {
+      "fonte": "Conjur",
+      "noticias": []
+    },
+    {
+      "fonte": "JOTA",
+      "noticias": []
+    }
+  ]
+}

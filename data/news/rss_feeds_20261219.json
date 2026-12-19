@@ -1,0 +1,54 @@
+{
+  "data_busca": "2026-12-19T15:44:03.319120",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/sete-unidades-federativas-defendem-inclusao-do-ibs-e-da-cbs-na-base-do-icms-em-2027",
+          "resumo": "Entre as capitais, apenas São Paulo se manifestou pela inclusão dos novos tributos na base do ISS",
+          "data_publicacao": "Sat, 19 Dec 2026 13:12:56 +0000",
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Carf mantém contribuição previdenciária por atuação de médicos em sociedade em conta de participação",
+          "link": "https://www.jota.info/tributos/carf-mantem-contribuicao-previdenciaria-por-atuacao-de-medicos-em-sociedade-em-conta-de-participacao",
+          "resumo": "Colegiado entendeu que participação dos médicos configurava prestação de serviço a hospital",
+          "data_publicacao": "Sat, 19 Dec 2026 09:19:22 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "Governo alega bomba fiscal e consegue barrar reajuste do Simples",
+          "link": "https://www.jota.info/legislativo/governo-alega-bomba-fiscal-e-consegue-barrar-reajuste-do-simples",
+          "resumo": "Impacto estimado do projeto ia de R$ 20 bilhões a R$ 100 bilhões por ano; relator não foi reeleito e Casa terá de indicar novo nome",
+          "data_publicacao": "Fri, 18 Dec 2026 14:01:07 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
