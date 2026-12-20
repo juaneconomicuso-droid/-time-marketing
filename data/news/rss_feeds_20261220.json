@@ -1,0 +1,64 @@
+{
+  "data_busca": "2026-12-20T16:00:21.963323",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Carf derruba cobrança de Cide contra Apple",
+          "link": "https://www.jota.info/tributos/carf-derruba-cobranca-de-cide-contra-apple",
+          "resumo": "Cobrança se refere a remessas ao exterior realizadas em 2020",
+          "data_publicacao": "Sun, 20 Dec 2026 10:12:48 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "Receita e Comitê ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/receita-e-comite-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+          "resumo": "Tributaristas avaliam que medida dá fôlego ao caixa das empresas, mas apontam dúvidas sobre o uso de créditos",
+          "data_publicacao": "Sat, 19 Dec 2026 18:14:16 +0000",
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/sete-unidades-federativas-defendem-inclusao-do-ibs-e-da-cbs-na-base-do-icms-em-2027",
+          "resumo": "Entre as capitais, apenas São Paulo se manifestou pela inclusão dos novos tributos na base do ISS",
+          "data_publicacao": "Sat, 19 Dec 2026 13:12:56 +0000",
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Carf mantém contribuição previdenciária por atuação de médicos em sociedade em conta de participação",
+          "link": "https://www.jota.info/tributos/carf-mantem-contribuicao-previdenciaria-por-atuacao-de-medicos-em-sociedade-em-conta-de-participacao",
+          "resumo": "Colegiado entendeu que participação dos médicos configurava prestação de serviço a hospital",
+          "data_publicacao": "Sat, 19 Dec 2026 09:19:22 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
