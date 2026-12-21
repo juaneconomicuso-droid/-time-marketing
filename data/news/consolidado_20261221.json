@@ -1,0 +1,69 @@
+{
+  "data_consolidacao": "2026-12-21T20:06:51.295246",
+  "total_fontes": 7,
+  "total_noticias": 3,
+  "fontes": [
+    {
+      "fonte": "Conjur",
+      "noticias": []
+    },
+    {
+      "fonte": "Tributário nos Bastidores",
+      "noticias": []
+    },
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Dias Toffoli homologa acordo para que CBS seja cobrada a partir de 1º de março",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-homologa-acordo-para-que-cbs-seja-cobrada-a-partir-de-1o-de-marco",
+          "resumo": "Decisão será analisada pelos demais ministros entre essa segunda-feira (21/12) e terça-feira (22/12)",
+          "data_publicacao": "Mon, 21 Dec 2026 18:13:32 +0000",
+          "palavras_chave": [
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Desembargador suspende inclusão de IBS e CBS na base de cálculo do ISS de SP",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/desembargador-suspende-inclusao-de-ibs-e-cbs-na-base-de-calculo-do-iss-de-sp",
+          "resumo": "Decisão concedendo tutela antecipada é a primeira sobre o assunto em segunda instância que se tem conhecimento em SP",
+          "data_publicacao": "Mon, 21 Dec 2026 10:21:08 +0000",
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "Toffoli homologa acordo que adia implementação da reforma tributária para março",
+          "link": "https://conjur.com.br/2026-dez-21/toffoli-homologa-acordo-que-adia-implementacao-da-reforma-tributaria-para-marco/",
+          "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal, homologou nesta segunda-feira (21/12) um acordo firmado entre a União, o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e entidades representativas do setor produtivo para adiar por dois meses a implementação da reforma tributária sobre o",
+          "data_publicacao": "Mon, 21 Dec 2026 18:47:53 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    },
+    {
+      "fonte": "JOTA",
+      "noticias": []
+    }
+  ]
+}
