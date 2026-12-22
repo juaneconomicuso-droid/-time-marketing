@@ -1,0 +1,90 @@
+{
+  "data_busca": "2026-12-22T17:53:12.558400",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Acordo para adiar a Reforma Tributária: uma virtude e muitas inconstitucionalidades",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/acordo-para-adiar-a-reforma-tributaria-uma-virtude-e-muitas-inconstitucionalidades",
+          "resumo": "A Constituição não confere à vontade das partes competência para negociar a sua própria observância",
+          "data_publicacao": "Tue, 22 Dec 2026 15:29:24 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Mais que um selo: a adesão à OCDE como motor de reformas",
+          "link": "https://www.jota.info/opiniao-e-analise/colunas/mulheres-na-regulacao/mais-que-um-selo-a-adesao-a-ocde-como-motor-de-reformas",
+          "resumo": "O processo pode melhorar a coordenação entre Executivo e Legislativo, fortalecer a governança e ajudar a atrair capital privado de longo prazo",
+          "data_publicacao": "Tue, 22 Dec 2026 13:30:08 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Fazenda vê noventena na CBS contrariar STF e deve recorrer de decisão",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/fazenda-ve-noventena-na-cbs-contrariar-stf-e-deve-recorrer-de-decisao",
+          "resumo": "Pasta afirma que julgamento em 1ª instância não deve prevalecer",
+          "data_publicacao": "Tue, 22 Dec 2026 09:48:40 +0000",
+          "palavras_chave": [
+            "CBS"
+          ]
+        },
+        {
+          "titulo": "Prerrogativas sem deveres? Precisamos incluir advogados na reforma do Judiciário",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/prerrogativas-sem-deveres-precisamos-incluir-advogados-na-reforma-do-judiciario",
+          "resumo": "Cobrar deveres éticos de juízes sem cobrar da advocacia é olhar só para metade do problema",
+          "data_publicacao": "Tue, 22 Dec 2026 08:10:57 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Dino paralisa julgamento sobre adiamento da reforma tributária, mas data de 1º de março permanece",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dino-paralisa-julgamento-sobre-adiamento-da-reforma-tributaria-mas-data-de-1o-de-marco-permanece",
+          "resumo": "Segundo o acordo, de 1º de janeiro a 28 de fevereiro de 2027 ainda serão cobrados PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS, como vigentes em 2026",
+          "data_publicacao": "Tue, 22 Dec 2026 01:06:41 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "Reforma tributária: como preparar contratos e gestão das locações",
+          "link": "https://conjur.com.br/2026-dez-22/reforma-tributaria-como-preparar-os-contratos-e-a-gestao-das-locacoes-para-2027/",
+          "resumo": "Em determinados contratos comerciais preexistentes, a primeira nota fiscal pode formalizar uma opção tributária irretratável até o término do prazo original. Por isso, locadores e administradoras devem avaliar o regime aplicável e seus efeitos sobre o contrato antes dessa emissão. Publicado em 14 de",
+          "data_publicacao": "Tue, 22 Dec 2026 16:17:11 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
+          "link": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/",
+          "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal, pediu destaque nesta segunda-feira (21/12) no julgamento do referendo da decisão monocrática do ministro Dias Toffoli que homologou um acordo para adiar por dois meses a implementação da reforma tributária sobre o consumo. Com o destaque, a previs",
+          "data_publicacao": "Tue, 22 Dec 2026 12:53:09 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
