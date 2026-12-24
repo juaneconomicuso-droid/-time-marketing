@@ -1,0 +1,96 @@
+{
+  "data_consolidacao": "2026-12-24T17:35:32.828051",
+  "total_fontes": 7,
+  "total_noticias": 6,
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "noticias": []
+    },
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "OAB pede ao STF que a reforma tributária tenha início em 2028",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/oab-pede-ao-stf-que-a-reforma-tributaria-tenha-inicio-em-2028",
+          "resumo": "De acordo com a OAB, o prazo se justifica pelas providências ainda necessárias para o início da reforma, como edição de atos regulamentares e realização de testes",
+          "data_publicacao": "Thu, 24 Dec 2026 11:15:38 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Carf aplica lei editada neste ano e reduz multa da Starbucks de 150% para 100%",
+          "link": "https://www.jota.info/tributos/carf-aplica-lei-editada-neste-ano-e-reduz-multa-da-starbucks-de-150-para-100",
+          "resumo": "Conselho diminuiu o percentual da multa qualificada de ofício por falta de pagamento de PIS e Cofins",
+          "data_publicacao": "Thu, 24 Dec 2026 09:46:42 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "Desajuste fiscal e um Natal indigesto para o Direito Financeiro",
+          "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-fiscal/desajuste-fiscal-e-um-natal-indigesto-para-o-direito-financeiro",
+          "resumo": "Não parece haver interesse em alterações mais estruturantes, deixando todos nós à espera de um milagre ou, como é mais provável, do próximo 'pacote”'",
+          "data_publicacao": "Thu, 24 Dec 2026 09:34:20 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        },
+        {
+          "titulo": "Diálogos da reforma tributária: mais prazo, mais pontas soltas",
+          "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-da-abdf/dialogos-da-reforma-tributaria-mais-prazo-mais-pontas-soltas",
+          "resumo": "Adiamento da reforma tributária do consumo acrescentou novas dúvidas a uma lista que já era longa",
+          "data_publicacao": "Wed, 23 Dec 2026 21:39:00 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "O acordo da CBS evitou o caos, mas a insegurança jurídica tem dono: a União",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/o-acordo-da-cbs-evitou-o-caos-mas-a-inseguranca-juridica-tem-dono-a-uniao",
+          "resumo": "A homologação de Toffoli vale por decisão monocrática precária; só uma emenda constitucional dá segurança à transição",
+          "data_publicacao": "Wed, 23 Dec 2026 14:23:48 +0000",
+          "palavras_chave": [
+            "CBS"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "Lucro presumido não se equipara a incentivo tributário para aumento de imposto",
+          "link": "https://conjur.com.br/2026-dez-24/lucro-presumido-nao-se-equipara-a-incentivo-tributario-para-aumento-de-imposto/",
+          "resumo": "Por não se tratar de um benefício fiscal, mas de um método simplificado de cálculo de tributos, o regime do lucro presumido não pode ser equiparado a incentivo tributário para justificar o aumento indireto de imposto a empresas. Com base nesse entendimento, a juíza federal Julia Cavalcante Silva Bar",
+          "data_publicacao": "Thu, 24 Dec 2026 11:21:38 +0000",
+          "palavras_chave": [
+            "tributário",
+            "imposto"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    },
+    {
+      "fonte": "Conjur",
+      "noticias": []
+    },
+    {
+      "fonte": "Tributário nos Bastidores",
+      "noticias": []
+    }
+  ]
+}
