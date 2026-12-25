@@ -1,0 +1,81 @@
+{
+  "data_busca": "2026-12-25T17:31:23.018662",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "O destaque de Dino e a pergunta que o acordo da reforma evitou",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/o-destaque-de-dino-e-a-pergunta-que-o-acordo-da-reforma-evitou",
+          "resumo": "Plenário terá de dizer se acordo pode suspender a extinção do PIS e da Cofins prevista em emenda constitucional",
+          "data_publicacao": "Fri, 25 Dec 2026 15:38:10 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Deduções de despesas com inovação tecnológica e os principais conflitos no Carf",
+          "link": "https://www.jota.info/opiniao-e-analise/colunas/por-dentro-do-carf/deducoes-de-despesas-com-inovacao-tecnologica-e-os-principais-conflitos-no-carf",
+          "resumo": "Demonstração robusta traz transparência e confiabilidade à substância das despesas decorrentes do incentivo",
+          "data_publicacao": "Fri, 25 Dec 2026 13:00:41 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "Chef Henrique Fogaça não praticou fraude ao declarar IRPJ, decide Carf",
+          "link": "https://www.jota.info/tributos/chef-henrique-fogaca-nao-praticou-fraude-ao-declarar-irpj-decide-carf",
+          "resumo": "Venceu a posição de que a fiscalização não conseguiu juntar provas que comprovem a alegada fraude da operação",
+          "data_publicacao": "Fri, 25 Dec 2026 10:11:23 +0000",
+          "palavras_chave": [
+            "CARF",
+            "IRPJ"
+          ]
+        },
+        {
+          "titulo": "OAB pede ao STF que a reforma tributária tenha início em 2028",
+          "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/oab-pede-ao-stf-que-a-reforma-tributaria-tenha-inicio-em-2028",
+          "resumo": "De acordo com a OAB, o prazo se justifica pelas providências ainda necessárias para o início da reforma, como edição de atos regulamentares e realização de testes",
+          "data_publicacao": "Thu, 24 Dec 2026 11:15:38 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Carf aplica lei editada neste ano e reduz multa da Starbucks de 150% para 100%",
+          "link": "https://www.jota.info/tributos/carf-aplica-lei-editada-neste-ano-e-reduz-multa-da-starbucks-de-150-para-100",
+          "resumo": "Conselho diminuiu o percentual da multa qualificada de ofício por falta de pagamento de PIS e Cofins",
+          "data_publicacao": "Thu, 24 Dec 2026 09:46:42 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "Desajuste fiscal e um Natal indigesto para o Direito Financeiro",
+          "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-fiscal/desajuste-fiscal-e-um-natal-indigesto-para-o-direito-financeiro",
+          "resumo": "Não parece haver interesse em alterações mais estruturantes, deixando todos nós à espera de um milagre ou, como é mais provável, do próximo 'pacote”'",
+          "data_publicacao": "Thu, 24 Dec 2026 09:34:20 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
