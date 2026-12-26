@@ -1,0 +1,82 @@
+{
+  "data_busca": "2026-12-26T16:47:51.491340",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Pessoas jurídicas podem ser autoras de softwares, diz Carf",
+          "link": "https://www.jota.info/tributos/pessoas-juridicas-podem-ser-autoras-de-softwares-diz-carf",
+          "resumo": "Conselho derrubou cobranças de IRPJ contra a Microsoft do Brasil por deduções de valores remetidos ao exterior",
+          "data_publicacao": "Sat, 26 Dec 2026 09:12:49 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "A reforma tributária também é um problema regulatório",
+          "link": "https://www.jota.info/tributos/a-reforma-tributaria-tambem-e-um-problema-regulatorio",
+          "resumo": "O Acórdão 3.290/2026 do TCU mostra como as regras da transição podem mudar o resultado de uma licitação",
+          "data_publicacao": "Sat, 26 Dec 2026 05:36:58 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "O destaque de Dino e a pergunta que o acordo da reforma evitou",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/o-destaque-de-dino-e-a-pergunta-que-o-acordo-da-reforma-evitou",
+          "resumo": "Plenário terá de dizer se acordo pode suspender a extinção do PIS e da Cofins prevista em emenda constitucional",
+          "data_publicacao": "Fri, 25 Dec 2026 15:38:10 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Deduções de despesas com inovação tecnológica e os principais conflitos no Carf",
+          "link": "https://www.jota.info/opiniao-e-analise/colunas/por-dentro-do-carf/deducoes-de-despesas-com-inovacao-tecnologica-e-os-principais-conflitos-no-carf",
+          "resumo": "Demonstração robusta traz transparência e confiabilidade à substância das despesas decorrentes do incentivo",
+          "data_publicacao": "Fri, 25 Dec 2026 13:00:41 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "Chef Henrique Fogaça não praticou fraude ao declarar IRPJ, decide Carf",
+          "link": "https://www.jota.info/tributos/chef-henrique-fogaca-nao-praticou-fraude-ao-declarar-irpj-decide-carf",
+          "resumo": "Venceu a posição de que a fiscalização não conseguiu juntar provas que comprovem a alegada fraude da operação",
+          "data_publicacao": "Fri, 25 Dec 2026 10:11:23 +0000",
+          "palavras_chave": [
+            "CARF",
+            "IRPJ"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "Sobreviventes da nova reforma tributária",
+          "link": "https://conjur.com.br/2026-dez-26/sobreviventes-da-nova-reforma-tributaria/",
+          "resumo": "É fato reconhecido pela maioria dos tributaristas que a reforma tributária de 1965-1966 foi a melhor que já tivemos. Ela começou com a Emenda Constitucional nº 18/1965 e se completou com o Código Tributário Nacional. Foi tecnicamente adequada, elaborada por pessoas competentes e atendia aos anseios ",
+          "data_publicacao": "Sat, 26 Dec 2026 12:20:56 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
