@@ -1,0 +1,104 @@
+{
+  "data_consolidacao": "2026-12-27T17:17:33.537498",
+  "total_fontes": 7,
+  "total_noticias": 7,
+  "fontes": [
+    {
+      "fonte": "Conjur",
+      "noticias": []
+    },
+    {
+      "fonte": "Tributário nos Bastidores",
+      "noticias": []
+    },
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Carf permite enquadrar hotel flutuante no Repetro-Sped e derruba cobrança contra Petrobras",
+          "link": "https://www.jota.info/tributos/carf-permite-enquadrar-hotel-flutuante-no-repetro-sped-e-derruba-cobranca-contra-petrobras",
+          "resumo": "A PGFN argumentou que o Repetro é um regime excepcional e, por isso, deveria ser interpretado de forma restritiva",
+          "data_publicacao": "Sun, 27 Dec 2026 09:16:23 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "Reforma do Judiciário precisa recuperar credibilidade junto ao cidadão",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-do-judiciario-precisa-recuperar-credibilidade-junto-ao-cidadao",
+          "resumo": "A crise de confiança na Justiça está no topo, mas a solução está na base",
+          "data_publicacao": "Sun, 27 Dec 2026 07:11:21 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Pessoas jurídicas podem ser autoras de softwares, diz Carf",
+          "link": "https://www.jota.info/tributos/pessoas-juridicas-podem-ser-autoras-de-softwares-diz-carf",
+          "resumo": "Conselho derrubou cobranças de IRPJ contra a Microsoft do Brasil por deduções de valores remetidos ao exterior",
+          "data_publicacao": "Sat, 26 Dec 2026 09:12:49 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "A reforma tributária também é um problema regulatório",
+          "link": "https://www.jota.info/tributos/a-reforma-tributaria-tambem-e-um-problema-regulatorio",
+          "resumo": "O Acórdão 3.290/2026 do TCU mostra como as regras da transição podem mudar o resultado de uma licitação",
+          "data_publicacao": "Sat, 26 Dec 2026 05:36:58 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "Tardio, mas bem-vindo: o acordo da reforma tributária como fato superveniente no STF",
+          "link": "https://conjur.com.br/2026-dez-27/tardio-mas-bem-vindo-o-acordo-da-reforma-tributaria-como-fato-superveniente-no-supremo/",
+          "resumo": "Em menos de uma semana, a reforma tributária do consumo teve o seu adiamento negado, novamente negado, acordado e, por fim, homologado. Em 16 de dezembro, o ministro Dias Toffoli indeferiu as liminares requeridas nas ADIs 8.053 e 8.071. No dia 18, o Plenário referendou a decisão por 7 votos a 3. No ",
+          "data_publicacao": "Sun, 27 Dec 2026 16:34:32 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Reforma tributária é uma oportunidade histórica aos juízes brasileiros",
+          "link": "https://conjur.com.br/2026-dez-27/reforma-tributaria-e-uma-oportunidade-historica-aos-juizes-brasileiros/",
+          "resumo": "Poucas gerações de magistrados tiveram o privilégio e a responsabilidade de exercer a jurisdição em momentos de transição histórica. Os juízes brasileiros que interpretarão a reforma tributária estão diante de um desses momentos. A reforma tributária, introduzida pela Emenda Constitucional 132/2023,",
+          "data_publicacao": "Sun, 27 Dec 2026 14:31:56 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "OAB aciona STF para adiar implementação da reforma tributária para 2028",
+          "link": "https://conjur.com.br/2026-dez-27/oab-aciona-stf-para-adiar-implementacao-da-reforma-tributaria-para-2028/",
+          "resumo": "O Conselho Federal da Ordem dos Advogados do Brasil ajuizou uma ação no Supremo Tribunal Federal para adiar para 1º de janeiro de 2028 a etapa da reforma tributária prevista para 2027. A entidade sustenta que a indefinição sobre como serão julgados os litígios envolvendo os novos tributos, somada às",
+          "data_publicacao": "Sun, 27 Dec 2026 13:33:47 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    },
+    {
+      "fonte": "JOTA",
+      "noticias": []
+    }
+  ]
+}
