@@ -1,0 +1,45 @@
+{
+  "data_busca": "2026-12-28T21:24:33.435866",
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Compra de tempo publicitário não é serviço técnico e fica sem IRRF, decide Carf",
+          "link": "https://www.jota.info/tributos/compra-de-tempo-publicitario-nao-e-servico-tecnico-e-fica-sem-irrf-decide-carf",
+          "resumo": "Conselheiros analisaram o contrato em que a Discovery no Brasil comprou os tempos do canal da emissora na Espanha",
+          "data_publicacao": "Mon, 28 Dec 2026 10:06:38 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "Exportações: chefe de divisão da PGFN alerta para decisões divergentes sobre IBS/CBS",
+          "link": "https://www.jota.info/tributos/exportacoes-chefe-de-divisao-da-pgfn-alerta-para-decisoes-divergentes-sobre-ibs-cbs",
+          "resumo": "Procurador-chefe da Fazenda cita decisões diferentes em ações do CECIEx sobre suspensão de alíquotas e defende maior protagonismo da União nas discussões sobre o IBS",
+          "data_publicacao": "Mon, 28 Dec 2026 10:00:08 +0000",
+          "palavras_chave": [
+            "IBS",
+            "CBS"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    }
+  ]
+}
