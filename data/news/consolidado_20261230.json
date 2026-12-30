@@ -1,0 +1,68 @@
+{
+  "data_consolidacao": "2026-12-30T23:09:45.851468",
+  "total_fontes": 7,
+  "total_noticias": 3,
+  "fontes": [
+    {
+      "fonte": "Conjur",
+      "noticias": []
+    },
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Appy faz sugestões para reforma tributária corporativa, mas vê dificuldade política",
+          "link": "https://www.jota.info/tributos/appy-faz-sugestoes-para-reforma-tributaria-corporativa-mas-ve-dificuldade-politica",
+          "resumo": "Ao JOTA, economista e ex-secretário da reforma tributária cita quatro eixos que precisam de novas regras",
+          "data_publicacao": "Wed, 30 Dec 2026 10:30:09 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "Carf nega alíquota zero de PIS/Cofins sobre venda de cosméticos por farmacêutica",
+          "link": "https://www.jota.info/tributos/carf-nega-aliquota-zero-de-pis-cofins-sobre-venda-de-cosmeticos-por-farmaceutica",
+          "resumo": "Veto à alíquota zero para industriais e importadores também vale para as vendas de produtos que eles não industrializam ou importam",
+          "data_publicacao": "Wed, 30 Dec 2026 09:34:47 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "Inclusão de sócio na execução fiscal: limites",
+          "link": "https://conjur.com.br/2026-dez-30/inclusao-de-socio-na-execucao-fiscal-limites/",
+          "resumo": "Não raras vezes, nos deparamos com a inclusão de pessoa física que compõe o quadro societário de determinada pessoa jurídica de direito privado (artigo 44, II, da Lei nº 10.406/2002 — Código Civil) como réu em ação de execução fiscal em curso e proposta contra essa mesma pessoa jurídica. À luz do Di",
+          "data_publicacao": "Wed, 30 Dec 2026 21:16:47 +0000",
+          "palavras_chave": [
+            "fiscal"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    },
+    {
+      "fonte": "JOTA",
+      "noticias": []
+    },
+    {
+      "fonte": "Tributário nos Bastidores",
+      "noticias": []
+    }
+  ]
+}
