@@ -1,0 +1,77 @@
+{
+  "data_consolidacao": "2027-01-01T18:46:10.904476",
+  "total_fontes": 7,
+  "total_noticias": 4,
+  "fontes": [
+    {
+      "fonte": "JOTA",
+      "feed_url": "https://www.jota.info/feed",
+      "noticias": [
+        {
+          "titulo": "Carf derruba contribuições previdenciárias sobre cessão de jovem aprendiz",
+          "link": "https://www.jota.info/tributos/carf-derruba-contribuicoes-previdenciarias-sobre-cessao-de-jovem-aprendiz",
+          "resumo": "Caso envolve receitas decorrentes de cessão de mão de obra por entidade beneficente de assistência social",
+          "data_publicacao": "Fri, 01 Jan 2027 10:11:29 +0000",
+          "palavras_chave": [
+            "CARF"
+          ]
+        },
+        {
+          "titulo": "O mercado de carbono entre a política climática e a reforma tributária",
+          "link": "https://www.jota.info/opiniao-e-analise/artigos/o-mercado-de-carbono-entre-a-politica-climatica-e-a-reforma-tributaria",
+          "resumo": "Os caminhos para desoneração dos créditos de carbono",
+          "data_publicacao": "Fri, 01 Jan 2027 08:20:11 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        },
+        {
+          "titulo": "O apocalipse tributário",
+          "link": "https://www.jota.info/opiniao-e-analise/colunas/radar-reforma-tributaria/o-apocalipse-tributario",
+          "resumo": "O que os acontecimentos de dezembro de 2026 revelam sobre o futuro do sistema tributário brasileiro",
+          "data_publicacao": "Thu, 31 Dec 2026 10:00:18 +0000",
+          "palavras_chave": [
+            "tributário"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Conjur",
+      "feed_url": "https://www.conjur.com.br/feed/",
+      "noticias": [
+        {
+          "titulo": "A Constituição não previu cláusula de prorrogação: o acordo que adiou a reforma tributária",
+          "link": "https://conjur.com.br/2027-jan-01/a-constituicao-nao-previu-clausula-de-prorrogacao-o-acordo-que-adiou-a-reforma-tributaria/",
+          "resumo": "Em 16 de dezembro de 2026, o ministro Dias Toffoli registrou, nas Ações Diretas de Inconstitucionalidade (ADIs) 8.053 e 8.071, a “impossibilidade de extensão do período de testes por decisão da Suprema Corte” [1]. Dois dias depois, o Plenário referendou o indeferimento da cautelar, “por ampla maiori",
+          "data_publicacao": "Fri, 01 Jan 2027 14:13:31 +0000",
+          "palavras_chave": [
+            "Reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "fonte": "Tributário.com.br",
+      "feed_url": "https://tributario.com.br/feed/",
+      "noticias": []
+    },
+    {
+      "fonte": "Receita Federal",
+      "feed_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+      "noticias": []
+    },
+    {
+      "fonte": "Tributário nos Bastidores",
+      "noticias": []
+    },
+    {
+      "fonte": "Conjur",
+      "noticias": []
+    },
+    {
+      "fonte": "JOTA",
+      "noticias": []
+    }
+  ]
+}
